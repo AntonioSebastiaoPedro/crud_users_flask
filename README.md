@@ -47,7 +47,7 @@ pip install flask flask-sqlalchemy
 ## Estrutura do Projeto
 
 ```
-roteirizador/
+crud_users/
 ├── app.py                 # Arquivo principal da aplicação
 ├── templates/
 │   ├── index.html        # Página principal
@@ -165,7 +165,3 @@ Para contribuir com o projeto:
 3. Commit suas mudanças
 4. Push para a branch
 5. Abra um Pull Request
-
-## Licença
-
-Este projeto está sob licença MIT. Veja o arquivo LICENSE para mais detalhes.
